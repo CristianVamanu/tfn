@@ -1,0 +1,225 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Module 1 review</title><style>:root{--bg:#0a0d0b;--card:#121815;--text:#e9efe9;--muted:#9fb0a5;--accent:#b7ff00;--line:#24302a}
+@media (prefers-color-scheme: light){:root:not([data-theme=dark]){--bg:#f6f8f5;--card:#fff;--text:#0d140f;--muted:#4d5b52;--accent:#4c7a00;--line:#dfe6e0}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 80px}h1{font-size:26px;line-height:1.25;margin:8px 0}
+h2{font-size:21px;margin:34px 0 6px}h2.mod{border-top:1px solid var(--line);padding-top:24px;color:var(--accent)}h3{font-size:17px;margin:22px 0 6px}
+.sub{color:var(--muted);margin:0 0 10px}.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);padding:10px 14px;border-radius:4px;margin:14px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:10px 0}summary{cursor:pointer;padding:12px 14px;font-weight:600}
+.body{padding:0 16px 14px;border-top:1px solid var(--line)}.tag{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:500;margin-left:6px}
+table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px;margin:8px 0 14px}th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+li.ok{color:var(--accent)}.ex{color:var(--muted);font-size:14px}</style></head><body><main><h1>AI Automation Freelancer: From Zero to First Client</h1><p class=sub>Find business problems, build AI-powered solutions, and package them into services.</p><div class=note>Review copy. Module 1 is written in full. Modules 2 to 6 and the graduation project are outlines (hidden drafts on the platform). Nothing here is live.</div><h2>Course page</h2><p>Learn how to identify business problems, build AI-powered solutions, package practical services, create a professional portfolio and develop a process for finding potential clients.</p><p>You build real projects from Module 2 onwards, mostly with n8n and an AI model of your choice, and finish with a graduation project that a reviewer assesses.</p><p><strong>Please note:</strong> this course teaches skills and a process. It does not guarantee income, clients or any particular result. What you earn depends on your effort, your market and many things outside the course.</p><h3>What you will be able to do</h3><ul><li>Explain what AI automation is, and what it is not, in plain language</li><li>Find and cost the repetitive work inside a real business</li><li>Build AI-assisted workflows with structured inputs and outputs</li><li>Test automations and make them reliable enough for a client</li><li>Present your work as portfolio case studies that show business value</li><li>Package, price and propose a clear automation service</li><li>Research, contact and talk to potential clients professionally</li></ul><h3>Tools you will need</h3><ul><li>A computer with a modern web browser (a phone is not enough for the build modules)</li><li>From Module 2: n8n, either free to self-host or on an n8n Cloud trial</li><li>From Module 2: an API key for one AI model (OpenAI, Anthropic or Google). The provider bills for use; course exercises use small amounts</li><li>A Google account, for the Sheets and Gmail exercises</li></ul><h2 class=mod>Module 1: Understanding the opportunity</h2><p class=sub>What AI automation is, where businesses lose time and money, and how to pick problems worth solving.</p><details open><summary>What AI automation actually is <span class=tag>video</span></summary><div class=body><p>Strip away the hype and AI automation is simple: <strong>software that does a repeatable job for a business, where at least one step needs the kind of reading or judgement that used to need a person.</strong></p>
+
+<h3>Start with plain automation</h3>
+<p>Every automation has the same three parts:</p>
+<ol>
+  <li><strong>A trigger</strong>: something happens. A form is submitted, an email arrives, a new row appears in a spreadsheet, it is 9am on Monday.</li>
+  <li><strong>Steps</strong>: the work. Look something up, copy data from one app to another, send a message, create an invoice.</li>
+  <li><strong>A result</strong>: something is now done that a person would otherwise have done by hand.</li>
+</ol>
+<p>Plain automation follows fixed rules: <em>if the form says "quote", add a row to the Quotes sheet and email the sales inbox.</em> It is fast and reliable, but it breaks down as soon as the input is messy. It cannot read a rambling email and work out what the customer wants.</p>
+
+<h3>What the AI adds</h3>
+<p>A large language model (the kind of AI behind ChatGPT, Claude or Gemini) is good at exactly the part rules cannot handle: understanding unstructured text. Inside a workflow it can:</p>
+<ul>
+  <li><strong>Classify</strong>: is this email a new enquiry, a complaint, an invoice or spam?</li>
+  <li><strong>Extract</strong>: pull the name, phone number, service, budget and deadline out of a free-text message.</li>
+  <li><strong>Summarise</strong>: turn a long document or call transcript into five bullet points.</li>
+  <li><strong>Draft</strong>: write a first reply in the business's tone for a person to check and send.</li>
+</ul>
+<p>So an AI automation is a normal workflow with one or more of these "thinking" steps inside it.</p>
+
+<h3>A worked example</h3>
+<p>A small kitchen-fitting company gets enquiries by email and through its website. Today the owner reads each one in the evening, copies the details into a spreadsheet and writes a reply. An AI automation for that job could look like this:</p>
+<ol>
+  <li><strong>Trigger:</strong> a new email arrives in the enquiries inbox.</li>
+  <li><strong>AI step:</strong> the model reads it and returns the customer's name, contact details, postcode, type of job and how soon they want it, in a fixed format.</li>
+  <li><strong>Rule step:</strong> if the postcode is outside the area they cover, tag it "out of area".</li>
+  <li><strong>Step:</strong> add a row to the enquiries sheet (or the CRM).</li>
+  <li><strong>AI step:</strong> draft a reply that thanks the customer and offers two survey slots.</li>
+  <li><strong>Human step:</strong> the owner gets a message with the draft and approves or edits it before it is sent.</li>
+</ol>
+<p>Notice what is not happening: the AI is not running the business. It does the reading and the first draft; the rules and the person stay in control.</p>
+
+<h3>Workflows and agents</h3>
+<p>You will hear the word <em>agent</em> a lot. In this course we use it carefully:</p>
+<ul>
+  <li>A <strong>workflow</strong> follows steps you designed, in an order you chose. AI is used inside particular steps.</li>
+  <li>An <strong>agent</strong> is given a goal and a set of tools, and the AI decides which tools to use and in what order.</li>
+</ul>
+<p>Agents are more flexible and much harder to make reliable. Most of what small businesses will pay for today is well-built workflows with AI steps, plus a person approving anything risky. We start there, and add agent-style decisions only where they earn their place.</p>
+
+<h3>What AI automation is not</h3>
+<ul>
+  <li><strong>It is not always right.</strong> Models can misread a message or state something false with confidence. Good automations check the AI's output, keep a person in the loop where mistakes are costly, and log what happened.</li>
+  <li><strong>It is not free to run.</strong> Automation platforms and AI models charge for use. Usually small amounts, but you must know them before you quote a client (Module 2).</li>
+  <li><strong>It does not fix a broken process.</strong> If nobody agrees how enquiries should be handled, automating it just makes the confusion faster.</li>
+</ul>
+
+<h3>Where you fit in</h3>
+<p>The tools are available to everyone. What a business pays for is someone who can <strong>find the repetitive, costly job, build a workflow that handles it reliably, and show that it works</strong>. That is the skill this course builds, one module at a time.</p>
+
+<h3>Before the next lesson</h3>
+<p>Think of one business you know well: your own, an employer, a friend's. Write down three jobs in it that happen every week and involve reading, copying or replying. Keep the list; you will use it in the module assignment.</p>
+</div></details><details open><summary>Where businesses waste time and money <span class=tag>video</span></summary><div class=body><p>Before you can sell an automation, you need to see the work it replaces. In most small businesses that work is hiding in plain sight: it is "just how things are done".</p>
+
+<h3>Seven places to look</h3>
+<ol>
+  <li><strong>Copying between systems.</strong> Details from an email typed into a spreadsheet, then into the accounting software, then into a calendar. Every re-type costs time and invites mistakes.</li>
+  <li><strong>Answering enquiries.</strong> New leads wait hours or days for a reply because the owner is busy doing the actual work. Some never get one.</li>
+  <li><strong>The same questions, again.</strong> Opening hours, prices, "do you cover my area?", "where is my order?". Someone answers them by hand every day.</li>
+  <li><strong>Documents.</strong> Invoices, receipts, application forms, contracts and delivery notes that a person reads and types up.</li>
+  <li><strong>Scheduling.</strong> The back-and-forth of finding a time for a call, survey or appointment, and the reminders before it.</li>
+  <li><strong>Reports.</strong> Weekly numbers pulled from three places and pasted into a document or message.</li>
+  <li><strong>Follow-ups that slip.</strong> Quotes that never get chased, reviews never asked for, customers who never hear back after a job.</li>
+</ol>
+
+<h3>How to spot them in a real business</h3>
+<p>Owners rarely say "I need automation". They say things like "I'm always behind on emails" or "I spend Sunday doing admin". Useful questions:</p>
+<ul>
+  <li>What do you do every day or every week that feels like copying and pasting?</li>
+  <li>Which jobs would you hand to an assistant tomorrow if you had one?</li>
+  <li>Where do things get forgotten or fall through the cracks?</li>
+  <li>What does a new customer enquiry go through, from first message to booked job?</li>
+</ul>
+<p>Look for these signals: a spreadsheet that everything revolves around, an inbox used as a to-do list, several apps that do not talk to each other, and mistakes caused by re-typing.</p>
+
+<h3>Put a number on it</h3>
+<p>A problem becomes a business case when it has a cost. Use the owner's own numbers, not guesses:</p>
+<p><strong>Minutes per task × times per week ÷ 60 × hourly cost × working weeks per year</strong></p>
+<p>Worked example: a member of staff spends about <strong>10 minutes</strong> logging and answering each enquiry, and the business gets about <strong>30 enquiries a week</strong>. That is 300 minutes, or <strong>5 hours a week</strong>. If that person costs the business <strong>£20 an hour</strong>, it is £100 a week, or roughly <strong>£4,800 a year</strong> over 48 working weeks.</p>
+<p>An automation that handles most of that work does not save the whole £4,800 (someone still checks and approves), but it gives you an honest, specific starting point for a conversation.</p>
+
+<h3>The costs that do not show on a timesheet</h3>
+<p>Some waste is harder to count but often matters more to the owner:</p>
+<ul>
+  <li><strong>Slow replies.</strong> Ask how many enquiries went unanswered last month, and what a typical job is worth. Let the owner draw the conclusion.</li>
+  <li><strong>Errors.</strong> A wrong price on an invoice, a double-booked appointment, a lost order.</li>
+  <li><strong>Owner time.</strong> An hour of the owner's evening is not worth £20 to them. It is time with family or time not spent selling.</li>
+</ul>
+<p>Do not invent statistics about lost revenue. Ask, write down what they tell you, and use their figures.</p>
+
+<h3>Your takeaway</h3>
+<p>You are looking for work that is <strong>frequent, repetitive and digital</strong>, with a cost the owner can feel. In the next lesson you will learn to sort those findings and pick the ones genuinely worth automating.</p>
+
+<h3>Exercise</h3>
+<p>Take the three jobs you wrote down after Lesson 1. For each one, estimate minutes per task and times per week, and work out the hours per month. If you can, check the numbers with someone who actually does the job.</p>
+</div></details><details open><summary>Identifying problems worth solving <span class=tag>video</span></summary><div class=body><p>Not every annoying task is a good automation project. Some are too rare to matter, some are too risky, and some need a better process before any software can help. This lesson gives you a simple way to choose.</p>
+
+<h3>Five questions for every candidate</h3>
+<ol>
+  <li><strong>How often does it happen?</strong> Daily beats monthly. Frequency is what turns minutes into hours.</li>
+  <li><strong>How much time or money does it cost?</strong> Use the formula from the last lesson.</li>
+  <li><strong>How much does the owner care?</strong> A task that annoys the owner every day is easier to sell than one only you think is inefficient.</li>
+  <li><strong>Can it be built?</strong> Are the inputs digital (email, forms, documents, spreadsheets)? Do the apps involved allow connections (most popular ones do, through an API or a built-in integration)? Is the job pattern-based, even if the inputs are messy?</li>
+  <li><strong>What happens if it goes wrong?</strong> A slightly odd draft reply that a person checks is low risk. An automation that sends payments or medical advice is not.</li>
+</ol>
+
+<h3>Score them</h3>
+<p>Give each candidate a score from 1 (poor) to 5 (strong) on <strong>frequency, cost, owner pain and feasibility</strong>, and a score for <strong>safety</strong> where 5 means a mistake would be easy to catch and cheap to fix. Add them up. You are not looking for perfect maths, just an honest comparison.</p>
+
+<p>Example: three candidates at a small accountancy practice.</p>
+<table>
+  <thead><tr><th>Task</th><th>Frequency</th><th>Cost</th><th>Pain</th><th>Feasibility</th><th>Safety</th><th>Total</th></tr></thead>
+  <tbody>
+    <tr><td>Chasing clients for missing receipts each month</td><td>4</td><td>4</td><td>5</td><td>5</td><td>5</td><td><strong>23</strong></td></tr>
+    <tr><td>Reading supplier invoices and entering them into the bookkeeping software</td><td>5</td><td>5</td><td>4</td><td>4</td><td>3</td><td><strong>21</strong></td></tr>
+    <tr><td>Writing the annual letter of advice to each client</td><td>1</td><td>3</td><td>2</td><td>2</td><td>1</td><td><strong>9</strong></td></tr>
+  </tbody>
+</table>
+<p>The receipt-chasing workflow wins: frequent, painful, easy to connect, and a mistake (a reminder sent twice) is harmless. Invoice entry is valuable too, but needs a review step because a wrong figure matters. The advice letter is rare and high-stakes: leave it to the accountant.</p>
+
+<h3>Red flags</h3>
+<ul>
+  <li><strong>"It's different every time."</strong> If nobody can describe the steps, the process needs defining first.</li>
+  <li><strong>No access.</strong> The data lives in an old system with no export or connection, or the owner will not share access.</li>
+  <li><strong>Regulated decisions.</strong> Legal, medical, financial or hiring decisions must stay with a qualified person. AI can prepare information for them; it should not decide.</li>
+  <li><strong>One-off jobs.</strong> A task done twice a year rarely pays back the build.</li>
+  <li><strong>Personal data with no care.</strong> If the workflow handles customer details, you will need to think about where data goes and who can see it (Module 2 covers this).</li>
+</ul>
+
+<h3>Fix the process first</h3>
+<p>Sometimes the best advice is not an automation at all: a shared inbox instead of three personal ones, a booking link instead of email ping-pong, one spreadsheet instead of five. Saying so builds trust, and the automation that follows will be simpler and more reliable.</p>
+
+<h3>Exercise</h3>
+<p>Score the three jobs from your list. Pick the highest scorer and write two sentences: what the automation would do, and what a person would still check.</p>
+</div></details><details open><summary>Choosing a business niche <span class=tag>video</span></summary><div class=body><p>"I build AI automations for businesses" is hard to remember and hard to trust. "I help independent estate agents reply to every viewing request within five minutes" is specific, and specific is what gets referrals.</p>
+
+<h3>Why a niche helps you</h3>
+<ul>
+  <li><strong>You learn their world.</strong> Their software, their busy seasons, their words for things. You sound like someone who understands, not someone selling technology.</li>
+  <li><strong>You reuse your work.</strong> The fifth enquiry workflow for a dental practice takes a fraction of the time of the first, and it is better.</li>
+  <li><strong>Your proof travels.</strong> A case study from one salon means a lot to the next salon owner, and owners in the same trade talk to each other.</li>
+</ul>
+<p>A niche is not forever. It is where you start so that your first projects add up to something.</p>
+
+<h3>What makes a good starting niche</h3>
+<ol>
+  <li><strong>They run on enquiries, bookings or paperwork.</strong> Trades, clinics, salons, estate and letting agents, recruitment agencies, accountants and bookkeepers, small online shops, coaches and agencies are typical examples.</li>
+  <li><strong>They can afford help.</strong> The business has staff or steady revenue, and saving hours matters to it.</li>
+  <li><strong>They use common software.</strong> Gmail or Outlook, Google Sheets or Excel, a popular booking tool, CRM or e-commerce platform. Common tools usually connect easily.</li>
+  <li><strong>You can reach them.</strong> You know people in the trade, have worked in it, or can find them easily in your area or online.</li>
+  <li><strong>You are interested.</strong> You will be reading about this trade for months. Pick one you do not find boring.</li>
+</ol>
+
+<h3>Use what you already have</h3>
+<p>Your past jobs, family businesses, hobbies and local network are an unfair advantage. Someone who worked in a restaurant already knows how bookings, rotas and supplier orders go wrong. Start by listing industries where you know how a normal day goes.</p>
+
+<h3>Check before you commit</h3>
+<p>For each candidate niche, spend an hour finding out:</p>
+<ul>
+  <li><strong>How many businesses can you name?</strong> If you cannot list 30 real ones you could contact, it may be too narrow or too hard to reach.</li>
+  <li><strong>Which tools do they use?</strong> Look at their websites (booking widgets, chat boxes, contact forms) and job adverts (they often list software).</li>
+  <li><strong>Which problems repeat?</strong> Read their reviews: complaints like "never got a reply" or "had to call three times" point straight at a process problem.</li>
+</ul>
+
+<h3>Common mistakes</h3>
+<ul>
+  <li><strong>Picking by trend, not access.</strong> A niche you cannot reach is worth less than an ordinary one where you know ten owners.</li>
+  <li><strong>Going too broad.</strong> "Small businesses" is not a niche. "Small businesses in hospitality" is closer. "Independent cafés with online ordering" is a niche.</li>
+  <li><strong>Switching every week.</strong> Give a niche time: a few months of real conversations before you judge it.</li>
+</ul>
+<p>And be realistic: choosing a niche does not guarantee clients. It makes your effort add up instead of scattering.</p>
+
+<h3>Exercise</h3>
+<p>Write down three candidate niches. For each, note three problems they probably have, the software they probably use, and how you would reach twenty of them. Choose one to use for the module assignment.</p>
+</div></details><details open><summary>Understanding what clients buy <span class=tag>video</span></summary><div class=body><p>Clients do not buy workflows, nodes, prompts or APIs. They buy a change in their business: fewer missed leads, evenings back, fewer mistakes, faster cash. Learning to talk about that change is as important as learning to build.</p>
+
+<h3>Outcomes, not features</h3>
+<p>Translate every feature into what it means for the owner:</p>
+<table>
+  <thead><tr><th>What you built</th><th>What the client hears</th></tr></thead>
+  <tbody>
+    <tr><td>An AI step that classifies incoming emails</td><td>Urgent jobs reach you first; spam and sales pitches stop wasting your time.</td></tr>
+    <tr><td>A workflow that logs enquiries to a sheet and drafts replies</td><td>Every enquiry gets a reply within minutes, and nothing is forgotten.</td></tr>
+    <tr><td>Automatic receipt reminders</td><td>You stop chasing clients by hand every month.</td></tr>
+    <tr><td>Invoice data extraction with a review step</td><td>Invoices go into the books in minutes, and you only check the ones the system is unsure about.</td></tr>
+  </tbody>
+</table>
+
+<h3>What else they are buying</h3>
+<ul>
+  <li><strong>Less risk.</strong> They worry it will break, send something embarrassing, or leak customer data. A test period, a human approval step and clear limits answer that worry.</li>
+  <li><strong>Clarity.</strong> Exactly what is included, what is not, how long it takes and what they need to provide.</li>
+  <li><strong>Someone to call.</strong> Who fixes it when an app changes or something stops working? Support and maintenance are part of the offer (Modules 5 and 6).</li>
+  <li><strong>Understanding.</strong> A short walkthrough video and a one-page explanation make the system theirs, not a black box.</li>
+</ul>
+
+<h3>How to describe an offer</h3>
+<p>Use this structure; you will turn it into a full service offer in Module 5:</p>
+<ol>
+  <li><strong>The problem</strong>, in their words: "Enquiries sit in the inbox until the evening."</li>
+  <li><strong>The result</strong>: "Every enquiry is logged and has a draft reply ready within five minutes."</li>
+  <li><strong>What is included</strong>: the workflow, testing with real examples, a walkthrough video, 30 days of fixes.</li>
+  <li><strong>What you need from them</strong>: access to the inbox and sheet, example enquiries, an hour for testing.</li>
+  <li><strong>Timeline</strong>: e.g. two weeks from access to handover.</li>
+</ol>
+
+<h3>Speak plainly</h3>
+<p>Drop the jargon. Say "the system reads the email and pulls out the customer's details", not "an LLM node performs entity extraction". If the owner cannot repeat your explanation to a colleague, simplify it.</p>
+
+<h3>Be honest about results</h3>
+<p>Estimate savings with the client's own figures, as you did in Lesson 2, and say what the estimate depends on. Never promise a revenue increase or a number of new customers. You cannot control those, and over-promising is the fastest way to lose trust. What you can promise is what the system does, how it was tested, and how you will support it.</p>
+
+<h3>Module 1 wrap-up</h3>
+<p>You now know what AI automation is, where businesses lose time, how to pick problems worth solving, how to choose a niche, and how to talk about value. The module assignment puts all of it together: a written analysis of one business and three processes that could be automated.</p>
+</div></details><details ><summary>Module 1 check <span class=tag>quiz</span></summary><div class=body><p><strong>Pass mark 70%, unlimited attempts.</strong></p><ol><li><p>Which of these best describes an AI automation?</p><ul><li>A chatbot that replaces all of a company&#x27;s staff</li><li class=ok>A workflow with a trigger and steps, where at least one step uses an AI model to read, classify, extract or draft ✓</li><li>Any software a business buys from an AI company</li><li>A spreadsheet with formulas</li></ul><p class=ex>An AI automation is a normal workflow (trigger, steps, result) with one or more steps that need the reading or drafting ability of an AI model.</p></li><li><p>In the course&#x27;s terms, what is the difference between a workflow and an agent?</p><ul><li>There is no difference</li><li class=ok>A workflow follows steps you designed; an agent is given a goal and tools and decides which steps to take ✓</li><li>Agents are always cheaper</li><li>Workflows cannot use AI</li></ul><p class=ex>Workflows follow a designed order of steps. Agents choose their own steps, which is more flexible and harder to make reliable.</p></li><li><p>A task takes 6 minutes, happens 40 times a week, and the person doing it costs £25 an hour. Roughly what does it cost per week?</p><ul><li>£25</li><li>£60</li><li class=ok>£100 ✓</li><li>£240</li></ul><p class=ex>6 × 40 = 240 minutes = 4 hours. 4 × £25 = £100 a week.</p></li><li><p>Which candidate is usually the WORST first automation project?</p><ul><li>Sending reminders to clients for missing documents every month</li><li>Logging new enquiries to a sheet with a draft reply for approval</li><li class=ok>Deciding on its own whether to approve a customer&#x27;s loan application ✓</li><li>Summarising weekly sales figures into a message</li></ul><p class=ex>Regulated, high-stakes decisions should stay with a qualified person. AI can prepare information, not decide.</p></li><li><p>Why does choosing a niche help a new freelancer?</p><ul><li>It guarantees clients</li><li class=ok>You learn one trade&#x27;s tools and language, reuse your work and your case studies mean more to similar businesses ✓</li><li>Niches pay double</li><li>It means you never need a portfolio</li></ul><p class=ex>A niche makes your effort add up. It does not guarantee clients.</p></li><li><p>Which statement should you make to a potential client?</p><ul><li>This will double your revenue</li><li class=ok>Based on your figures of 30 enquiries a week at about 10 minutes each, this could save around 5 hours a week, and here is what that depends on ✓</li><li>AI never makes mistakes</li><li>You will not need to check anything ever again</li></ul><p class=ex>Use the client&#x27;s own numbers, say what the estimate depends on, and never promise revenue or perfection.</p></li></ol></div></details><details ><summary>Assignment: business problem analysis <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 7 after enrolment. Changes can be requested; resubmission allowed.</p><p>Analyse a real or realistic business and identify <strong>three processes</strong> that could benefit from automation.</p><h3>Deliverable</h3><p>A documented business problem analysis (one to two pages, or the equivalent in the text box). Include:</p><ol><li><strong>The business</strong>: what it does, roughly how big it is, which software it uses. If it is a real business, do not include private or personal data about its customers.</li><li><strong>Three processes</strong>: for each, describe the trigger, the steps a person does today, and who does them.</li><li><strong>The cost</strong>: minutes per task, times per week and an hourly cost, with the hours and cost per month. Say where each figure comes from (asked the owner, observed, or estimated).</li><li><strong>Your scores</strong>: frequency, cost, owner pain, feasibility and safety (1 to 5) for each process.</li><li><strong>Your pick</strong>: which process you would automate first, what the automation would do, and what a person would still check.</li></ol><h3>How it is reviewed</h3><p>A reviewer checks that the processes are specific, the costs are worked out and their sources are stated, and that your pick is sensible and safe. You may be asked to change something before it is approved.</p></div></details><h2 class=mod>Module 2: Your AI toolkit</h2><p class=sub>AI models, prompting, structured outputs, automation platforms, APIs, and the costs and limits you must know before building for clients.</p><details ><summary>Understanding modern AI models <span class=tag>outline</span></summary><div class=body><ul><li>What a large language model does and does not do</li><li>Choosing between the main model providers for business tasks</li><li>Tokens, context windows and why they matter for cost and accuracy</li></ul></div></details><details ><summary>Prompt engineering fundamentals <span class=tag>outline</span></summary><div class=body><ul><li>Role, task, context, format: a repeatable prompt structure</li><li>Giving examples and handling edge cases</li><li>Testing prompts against real inputs, not one lucky example</li></ul></div></details><details ><summary>Structured AI outputs <span class=tag>outline</span></summary><div class=body><ul><li>Why automations need JSON, not paragraphs</li><li>Defining fields, types and allowed values</li><li>Validating the output and handling a bad response</li></ul></div></details><details ><summary>Introduction to automation platforms <span class=tag>outline</span></summary><div class=body><ul><li>n8n, Make and Zapier compared for client work</li><li>Setting up n8n: self-hosted or cloud</li><li>Your first workflow: trigger, steps, result</li></ul></div></details><details ><summary>Connecting applications and APIs <span class=tag>outline</span></summary><div class=body><ul><li>Credentials and connecting Gmail and Google Sheets</li><li>What an API request is: method, URL, headers, body</li><li>Calling an AI model from a workflow</li></ul></div></details><details ><summary>Automation costs, privacy and limitations <span class=tag>outline</span></summary><div class=body><ul><li>Estimating running costs: platform, AI usage, hosting</li><li>Personal data: what goes where, and what to tell the client</li><li>Rate limits, outages and when not to use AI</li></ul></div></details><details ><summary>Assignment: AI-assisted workflow <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 21 after enrolment. Changes can be requested; resubmission allowed.</p><p>Create an AI-assisted workflow with <strong>structured inputs and outputs</strong>.</p><h3>Deliverable</h3><p>A working demonstration and an explanation:</p><ul><li>A screen recording (2 to 5 minutes) of the workflow running on at least three different example inputs, shared as a link.</li><li>A screenshot of the workflow.</li><li>A short explanation: the trigger, the input format, the prompt, the output fields and how the workflow checks the AI's output.</li><li>What it costs to run per item, roughly, and one limitation you found.</li></ul></div></details><h2 class=mod>Module 3: Build your first solutions</h2><p class=sub>Lead capture, customer enquiries, workflow automation and document processing, then testing, debugging and reliability.</p><details ><summary>AI lead capture and qualification <span class=tag>outline</span></summary><div class=body><ul><li>Capturing leads from forms and email</li><li>Qualifying with clear criteria the client agrees</li><li>Routing hot leads to a person fast</li></ul></div></details><details ><summary>Automated customer enquiries <span class=tag>outline</span></summary><div class=body><ul><li>Classify, extract, log, draft</li><li>Human approval before anything is sent</li><li>Answering common questions from the client&#x27;s own information</li></ul></div></details><details ><summary>Business workflow automation <span class=tag>outline</span></summary><div class=body><ul><li>Reminders, follow-ups and scheduled reports</li><li>Connecting the tools a small business already uses</li><li>Keeping workflows simple enough to hand over</li></ul></div></details><details ><summary>AI document processing <span class=tag>outline</span></summary><div class=body><ul><li>Reading invoices, receipts and forms</li><li>Extracting fields with confidence checks</li><li>Sending unsure cases to a person</li></ul></div></details><details ><summary>Testing and debugging <span class=tag>outline</span></summary><div class=body><ul><li>Building a set of test inputs, including awkward ones</li><li>Reading execution logs</li><li>Fixing the cause, not the symptom</li></ul></div></details><details ><summary>Reliability and error handling <span class=tag>outline</span></summary><div class=body><ul><li>Retries, timeouts and error workflows</li><li>Alerts when something fails</li><li>Logging so you can explain what happened</li></ul></div></details><details ><summary>Assignment: customer enquiry automation <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 35 after enrolment. Changes can be requested; resubmission allowed.</p><p>Build a working <strong>customer enquiry automation</strong>.</p><h3>Deliverable</h3><ul><li>A demonstration: a screen recording of real or realistic enquiries going through the workflow, shared as a link.</li><li>A workflow diagram (a screenshot of the workflow is fine, with the steps labelled).</li><li>An explanation: what triggers it, what the AI does, what the rules do, where a person approves, and what happens when something fails.</li><li>Your test cases: at least five inputs, including one awkward or incomplete enquiry, and what the workflow did with each.</li></ul></div></details><h2 class=mod>Module 4: Build your portfolio</h2><p class=sub>Choose, record and write up projects so that a business owner can see the value in two minutes.</p><details ><summary>Why portfolios matter <span class=tag>outline</span></summary><div class=body><ul><li>Proof beats promises</li><li>What a business owner looks for</li><li>Portfolio projects when you have no clients yet</li></ul></div></details><details ><summary>Choosing portfolio projects <span class=tag>outline</span></summary><div class=body><ul><li>Projects that match your niche</li><li>Realistic scenarios and honest labelling</li><li>Three projects that show range</li></ul></div></details><details ><summary>Recording project demonstrations <span class=tag>outline</span></summary><div class=body><ul><li>Screen recording setup</li><li>A two-minute demo structure</li><li>Hiding credentials and personal data</li></ul></div></details><details ><summary>Writing project case studies <span class=tag>outline</span></summary><div class=body><ul><li>Problem, solution, result, limits</li><li>Using numbers honestly</li><li>Screenshots that explain themselves</li></ul></div></details><details ><summary>Presenting business value <span class=tag>outline</span></summary><div class=body><ul><li>Leading with the outcome</li><li>Before and after</li><li>Speaking the client&#x27;s language</li></ul></div></details><details ><summary>Publishing your professional portfolio <span class=tag>outline</span></summary><div class=body><ul><li>Where to publish</li><li>Structure of a portfolio page</li><li>Keeping it up to date</li></ul></div></details><details ><summary>Assignment: three portfolio projects <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 49 after enrolment. Changes can be requested; resubmission allowed.</p><p>Publish <strong>three demonstrable projects</strong>.</p><h3>Deliverable</h3><p>For each project, a link to the published case study with a demo recording, plus a short note: the business problem, what you built, and what you would improve. Label realistic scenarios as such; do not present them as paid client work.</p></div></details><h2 class=mod>Module 5: Package your services</h2><p class=sub>Turn your skills into a clear offer: deliverables, pricing, proposals, a service page and professional communication.</p><details ><summary>Choosing your service offering <span class=tag>outline</span></summary><div class=body><ul><li>One clear service to start</li><li>Build, maintain or both</li><li>Matching the offer to your niche</li></ul></div></details><details ><summary>Defining project deliverables <span class=tag>outline</span></summary><div class=body><ul><li>What is in scope and what is not</li><li>Handover: documentation, walkthrough, access</li><li>Avoiding scope creep</li></ul></div></details><details ><summary>Understanding service pricing <span class=tag>outline</span></summary><div class=body><ul><li>Fixed price, day rate and retainers</li><li>Including running costs and maintenance</li><li>Pricing assumptions you can explain</li></ul></div></details><details ><summary>Creating proposals <span class=tag>outline</span></summary><div class=body><ul><li>A one-page proposal structure</li><li>Timeline, payment terms and what you need from the client</li><li>Following up without pressure</li></ul></div></details><details ><summary>Creating a professional service page <span class=tag>outline</span></summary><div class=body><ul><li>Headline, problem, result, process</li><li>Proof from your portfolio</li><li>A clear next step</li></ul></div></details><details ><summary>Communicating professionally with clients <span class=tag>outline</span></summary><div class=body><ul><li>Response times and expectations</li><li>Bad news early</li><li>Written records of decisions</li></ul></div></details><details ><summary>Assignment: service offer and sample proposal <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 63 after enrolment. Changes can be requested; resubmission allowed.</p><p>Create a <strong>service offer</strong> with deliverables, pricing assumptions and a <strong>sample proposal</strong>.</p><h3>Deliverable</h3><ul><li>The service offer: who it is for, the problem, the result, what is included and excluded.</li><li>Your pricing and the assumptions behind it (hours, running costs, maintenance).</li><li>A sample proposal for a realistic business in your niche, clearly marked as a sample.</li></ul></div></details><h2 class=mod>Module 6: Find potential clients</h2><p class=sub>Research and contact suitable businesses, run discovery calls, handle objections, and deliver and maintain projects professionally.</p><details ><summary>Identifying suitable businesses <span class=tag>outline</span></summary><div class=body><ul><li>Building a list from your niche</li><li>Signs a business has the problem you solve</li><li>Respecting privacy and marketing rules</li></ul></div></details><details ><summary>Researching potential clients <span class=tag>outline</span></summary><div class=body><ul><li>What to look at before you contact anyone</li><li>Finding the decision maker</li><li>Recording research in a simple tracker</li></ul></div></details><details ><summary>Personalised outreach <span class=tag>outline</span></summary><div class=body><ul><li>Short, specific, helpful messages</li><li>Channels: email, LinkedIn, local networks</li><li>Following up without spamming</li></ul></div></details><details ><summary>Discovery calls <span class=tag>outline</span></summary><div class=body><ul><li>Questions that uncover the real process</li><li>Measuring the problem together</li><li>Agreeing a next step</li></ul></div></details><details ><summary>Handling objections <span class=tag>outline</span></summary><div class=body><ul><li>Price, trust, timing and &#x27;we tried AI before&#x27;</li><li>Answering honestly</li><li>Knowing when to walk away</li></ul></div></details><details ><summary>Delivering projects professionally <span class=tag>outline</span></summary><div class=body><ul><li>Kick-off, access and milestones</li><li>Testing with the client</li><li>Handover and sign-off</li></ul></div></details><details ><summary>Ongoing maintenance and client relationships <span class=tag>outline</span></summary><div class=body><ul><li>Monitoring and fixes</li><li>Maintenance agreements</li><li>Turning one project into the next</li></ul></div></details><details ><summary>Assignment: prospect research and outreach campaign <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 77 after enrolment. Changes can be requested; resubmission allowed.</p><p>Create a <strong>prospect research document</strong> and a <strong>personalised outreach campaign</strong>.</p><h3>Deliverable</h3><ul><li>Research on at least ten suitable businesses: why each fits, the likely problem, the decision maker's role (no private personal data).</li><li>Personalised first messages for at least five of them, and a follow-up message.</li><li>How you will track replies and next steps.</li></ul><p>You do not have to send the messages for this assignment. If you do, follow the marketing and privacy rules that apply where you and they are based.</p></div></details><h2 class=mod>Final graduation project</h2><p class=sub>An end-to-end AI automation solution for a realistic business scenario, assessed by a reviewer.</p><details ><summary>Graduation project: end-to-end AI automation <span class=tag>assignment</span></summary><div class=body><p class=sub>Suggested deadline: day 91 after enrolment. Changes can be requested; resubmission allowed.</p><p>Build an <strong>end-to-end AI automation solution</strong> for a realistic business scenario.</p><h3>Submit</h3><ul><li>A working demonstration (screen recording link).</li><li>An explanation of the business problem.</li><li>The automation workflow (diagram or labelled screenshot).</li><li>Screenshots or video of it running.</li><li>The expected business benefits, with the figures and assumptions behind them.</li><li>Limitations and maintenance considerations.</li></ul><h3>How it is reviewed</h3><p>A reviewer assesses the submission and may ask for changes. Approved projects become eligible for display in your portfolio.</p></div></details></main></body></html>
