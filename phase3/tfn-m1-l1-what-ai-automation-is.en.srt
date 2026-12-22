@@ -1,59 +1,71 @@
 1
-00:00:00,550 --> 00:00:03,614
-AI automation, without the hype.
+00:00:00,750 --> 00:00:03,210
+Let's take the hype out of AI automation.
 
 2
-00:00:03,950 --> 00:00:06,915
+00:00:03,730 --> 00:00:05,850
 Every automation has three parts.
 
 3
-00:00:07,050 --> 00:00:11,334
-A trigger: something happens, like a new email arriving.
+00:00:05,950 --> 00:00:09,330
+A trigger, something that happens, like a new email arriving.
 
 4
-00:00:11,450 --> 00:00:15,367
-Steps: the work a person would otherwise do by hand.
+00:00:09,630 --> 00:00:12,930
+Then the steps, the work someone would normally do by hand.
 
 5
-00:00:15,450 --> 00:00:17,928
-And a result: the job is done.
+00:00:12,990 --> 00:00:14,690
+And finally, the result.
 
 6
-00:00:18,550 --> 00:00:23,672
-Plain automation follows fixed rules. Clean input goes straight through.
+00:00:14,890 --> 00:00:16,310
+The job gets done.
 
 7
-00:00:23,950 --> 00:00:26,629
-But real messages are messy.
+00:00:16,750 --> 00:00:19,490
+Normal automation just follows fixed rules.
 
 8
-00:00:26,750 --> 00:00:30,089
-The rule can't find what it needs, and stops.
+00:00:19,510 --> 00:00:22,830
+So when the input is clean, it goes straight through.
 
 9
-00:00:31,350 --> 00:00:33,717
-An AI step can read.
+00:00:22,970 --> 00:00:24,850
+But real messages are messy.
 
 10
-00:00:33,950 --> 00:00:39,440
-It pulls out the name, the postcode, the job and the deadline, in a fixed format.
+00:00:25,030 --> 00:00:28,030
+The rule can't find what it's looking for, so it stops.
 
 11
-00:00:39,750 --> 00:00:44,211
-Now the rules work again: check the area, log it in the sheet.
+00:00:29,350 --> 00:00:31,870
+This is where an AI step comes in.
 
 12
-00:00:44,550 --> 00:00:47,166
-The AI drafts a reply.
+00:00:31,910 --> 00:00:39,650
+It can actually read the message, and pull out the name, the postcode, the job, and the deadline, in the same format every time.
 
 13
-00:00:47,350 --> 00:00:51,011
-And a person approves it before anything is sent.
+00:00:39,950 --> 00:00:41,710
+Now the rules work again.
 
 14
-00:00:52,150 --> 00:00:57,556
-That's AI automation: a normal workflow, with a step that can read.
+00:00:41,870 --> 00:00:44,210
+Check the area, and log it in the sheet.
 
 15
-00:00:57,850 --> 00:01:03,475
-The AI reads and drafts. The rules, and the person, stay in control.
+00:00:44,410 --> 00:00:49,490
+The AI writes a draft reply, and a person approves it before anything gets sent.
+
+16
+00:00:50,350 --> 00:00:52,090
+So that's AI automation.
+
+17
+00:00:52,450 --> 00:00:55,290
+A normal workflow, with one step that can read.
+
+18
+00:00:55,470 --> 00:00:59,860
+The AI reads and drafts, while the rules, and the person, stay in control.
