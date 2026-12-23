@@ -1,6 +1,6 @@
 # Step 1 report: staff access, navigation, campuses
 
-Branch `claude/step-1-campuses`. Built and tested on the local copy only. **Not deployed.**
+Branch `claude/step-1-campuses`. Built and tested on the local copy, then deployed to theforgenetwork.net on 23 December 2026 with migrations 029 and 030 and the two draft courses.
 
 ## What changed for members
 
