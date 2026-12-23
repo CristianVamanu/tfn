@@ -1,71 +1,71 @@
 1
-00:00:00,750 --> 00:00:03,210
+00:00:00,750 --> 00:00:03,390
 Let's take the hype out of AI automation.
 
 2
-00:00:03,730 --> 00:00:05,850
+00:00:03,890 --> 00:00:06,150
 Every automation has three parts.
 
 3
-00:00:05,950 --> 00:00:09,330
+00:00:06,170 --> 00:00:09,770
 A trigger, something that happens, like a new email arriving.
 
 4
-00:00:09,630 --> 00:00:12,930
+00:00:10,070 --> 00:00:13,530
 Then the steps, the work someone would normally do by hand.
 
 5
-00:00:12,990 --> 00:00:14,690
+00:00:13,590 --> 00:00:15,250
 And finally, the result.
 
 6
-00:00:14,890 --> 00:00:16,310
+00:00:15,410 --> 00:00:16,930
 The job gets done.
 
 7
-00:00:16,750 --> 00:00:19,490
+00:00:17,050 --> 00:00:20,090
 Normal automation just follows fixed rules.
 
 8
-00:00:19,510 --> 00:00:22,830
+00:00:20,110 --> 00:00:23,250
 So when the input is clean, it goes straight through.
 
 9
-00:00:22,970 --> 00:00:24,850
+00:00:23,270 --> 00:00:25,510
 But real messages are messy.
 
 10
-00:00:25,030 --> 00:00:28,030
+00:00:25,630 --> 00:00:28,750
 The rule can't find what it's looking for, so it stops.
 
 11
-00:00:29,350 --> 00:00:31,870
+00:00:29,550 --> 00:00:32,230
 This is where an AI step comes in.
 
 12
-00:00:31,910 --> 00:00:39,650
+00:00:32,290 --> 00:00:40,370
 It can actually read the message, and pull out the name, the postcode, the job, and the deadline, in the same format every time.
 
 13
-00:00:39,950 --> 00:00:41,710
+00:00:40,550 --> 00:00:42,290
 Now the rules work again.
 
 14
-00:00:41,870 --> 00:00:44,210
+00:00:42,450 --> 00:00:44,790
 Check the area, and log it in the sheet.
 
 15
-00:00:44,410 --> 00:00:49,490
+00:00:44,970 --> 00:00:50,310
 The AI writes a draft reply, and a person approves it before anything gets sent.
 
 16
-00:00:50,350 --> 00:00:52,090
+00:00:50,950 --> 00:00:52,710
 So that's AI automation.
 
 17
-00:00:52,450 --> 00:00:55,290
+00:00:53,110 --> 00:00:56,010
 A normal workflow, with one step that can read.
 
 18
-00:00:55,470 --> 00:00:59,860
+00:00:56,190 --> 00:01:00,820
 The AI reads and drafts, while the rules, and the person, stay in control.
