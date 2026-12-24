@@ -1,6 +1,6 @@
 # Step 3: the professor's desk
 
-Status: built and tested on the local copy. Not deployed.
+Status: deployed to theforgenetwork.net on 24 December 2026 (commit 21192d2c, migration 032 applied, database snapshot taken first).
 Branch: `claude/step-3-professor-desk`
 
 ## What is new
