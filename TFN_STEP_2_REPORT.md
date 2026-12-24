@@ -1,6 +1,6 @@
 # Step 2 report: Forged Steel look, new landing, lesson details, file hand-ins
 
-Branch `claude/step-2-forged-steel`. Built and tested on the local copy. **Not deployed.**
+Branch `claude/step-2-forged-steel`. Built and tested on the local copy, then deployed to theforgenetwork.net on 24 December 2026 with migration 031 (commit a3a94f0a). The server run finished without errors and the pages answer; signed-in screens and cloud uploads on the live site still need a look by a person.
 
 ## What changes for members
 
