@@ -1,6 +1,6 @@
 # Step 4: missions, challenges and honest progress
 
-Status: built and tested on a local copy. Not deployed.
+Status: live on theforgenetwork.net since 26 December 2026 (commit 0281b1eb, database snapshot saved, migration 033 applied).
 Branch: `claude/step-4-missions`
 
 ## What is new
