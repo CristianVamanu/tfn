@@ -1,6 +1,6 @@
 # Step 6: campus quiz and new landing page
 
-Status: built and tested on a local copy. Not deployed.
+Status: live since 26 December 2026 (commit f0dfcba9, no migration, database snapshot saved first).
 Branch: `claude/step-6-quiz-landing`
 
 ## The campus quiz (`/welcome/quiz/`)
