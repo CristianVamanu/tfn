@@ -1,6 +1,6 @@
 # Step 5: the five daily screens
 
-Status: built and tested on a local copy. Not deployed.
+Status: live since 26 December 2026 (commit 42edcb05, migration 034 applied, database snapshot saved first).
 Branch: `claude/step-5-app-layout`
 
 The layout follows the structure of realworldapp.com (five tabs, a daily checklist, a lesson path, a daily puzzle, squads). The look, words, icons and art are TFN's own. Nothing was taken from their site.
@@ -66,7 +66,7 @@ The menu checks in phase2 and one Home check in step4 were changed on purpose, b
 - Without staff questions, a new member sees no daily question until they pass their first quiz. Ten or twenty questions per campus are a good start.
 - There are no missions on the live site until staff create them, so Home lists the next lesson, the question and own tasks.
 
-## Not built yet
+## Not part of this step (see Step 6)
 
 - The campus quiz at sign-up.
 - The landing page in the new order (without invented stories or member numbers).
