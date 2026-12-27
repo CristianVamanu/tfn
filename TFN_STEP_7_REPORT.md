@@ -1,6 +1,7 @@
 # Step 7: the game look and the new landing page
 
-Status: built and tested on the local copy. Not deployed.
+Status: live on theforgenetwork.net since 27 December 2026 (commit af392a9e, deploy run 52095036879). The deploy check got HTTP 200 for the
+landing page and every page it opens; it does not open the quiz.
 
 ## What changed for visitors
 - The landing page follows the order and layout of realworldapp.com: menu button, centred logo, centred hero with one big button and a
