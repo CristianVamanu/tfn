@@ -40,6 +40,6 @@ Rollback: go back to the previous version of the code, then `DROP TABLE gr_forge
 
 ## Tests
 
-All 12 test groups ran on this version, including roles, payments and lessons: 221 checks passed, 0 failed. The new group (`tests/e2e/step9.mjs`) compares every figure with the database, checks that members cannot see or change each other's activities, and checks phones (320 and 390 px), tablet and small laptop.
+All 12 test groups pass, including roles, payments and lessons: 221 checks passed, 0 failed. A separate check opened 222 page views as every kind of user, on desktop and phone. It found one admin page 2 px too wide on phones; that is fixed and the check now finds nothing. The new group (`tests/e2e/step9.mjs`) compares every figure with the database, checks that members cannot see or change each other's activities, and checks phones (320 and 390 px), tablet and small laptop.
 
 Not tested: a real iPhone, and the live server.
