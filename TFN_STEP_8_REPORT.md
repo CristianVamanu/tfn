@@ -1,6 +1,6 @@
 # Step 8: the landing page, matched to realworldapp.com
 
-Status: built and tested on a local copy. Not deployed.
+Status: live on theforgenetwork.net since 31 December 2026 (commit ff858203, deploy run 53042816457).
 
 ## What changed
 - Same sections, order, proportions and finish as the reference: striped hero with a large framed picture, grey glass pills, running strip,
