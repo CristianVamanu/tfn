@@ -1,6 +1,6 @@
 # Step 9: the inside of the app in the new look
 
-Status: built and tested locally. Not live yet.
+Status: built and tested locally. Live since 31 December 2026 (deploy of commit e803672b finished without errors, all page checks answered).
 
 ## What members see
 
