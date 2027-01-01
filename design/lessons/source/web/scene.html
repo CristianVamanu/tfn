@@ -1,0 +1,34 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:DM;font-weight:100 1000;src:url(dm-sans-latin-opsz-normal.woff2)}@font-face{font-family:Mi;src:url(michroma-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;background:#0b0d08;color:#f3f6ea;font-family:DM}
+#bg{position:absolute;inset:0;background:radial-gradient(900px 520px at 50% 46%,rgba(183,255,0,.11),transparent 70%),linear-gradient(#0b0d08,#0e110a)}
+.s{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:90px;opacity:0}
+h1{font-weight:600;font-size:118px;letter-spacing:-.035em;line-height:1;text-align:center}.sub{font-size:42px;color:#aab39a;margin-top:34px}
+.wm{display:flex;gap:20px;align-items:center;color:#f3f6ea}.wm svg{width:76px;height:76px;color:#b7ff00}.wm b{font:400 34px Mi;display:block;letter-spacing:.04em}.wm i{font:400 17px Mi;letter-spacing:.44em;color:#b7ff00;display:block;margin-top:8px}
+.row{display:flex;align-items:center}.tile{width:380px;height:330px;border-radius:30px;background:#171b11;border:2px solid #2b3220;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:34px;position:relative}.tile .ic{position:absolute;top:44px;height:150px;display:flex;align-items:center;justify-content:center}.tile b{font-weight:600;font-size:38px;letter-spacing:-.02em}.tile em{font-style:normal;color:#9aa588;font-size:26px;margin-top:6px;height:34px}
+.tile.on{border-color:#b7ff00;box-shadow:0 0 70px -18px rgba(183,255,0,.55)}
+.ln{width:150px;height:6px;border-radius:3px;background:#2b3220;position:relative}.ln u{position:absolute;inset:0;background:#b7ff00;border-radius:3px;transform-origin:left;transform:scaleX(0)}.ln s{position:absolute;width:26px;height:26px;border-radius:50%;background:#ecffc2;top:-10px;left:0;box-shadow:0 0 34px 8px rgba(183,255,0,.7);opacity:0}
+.todo{display:flex;flex-direction:column;gap:26px;margin-top:56px}.todo div{display:flex;gap:28px;align-items:center;font-size:48px;font-weight:500;background:#171b11;border:2px solid #2b3220;border-radius:24px;padding:28px 42px;width:1120px}.todo div span{width:54px;height:54px;border-radius:50%;background:#b7ff00;color:#131a02;display:grid;place-items:center;font-weight:700;font-size:32px;flex:none}.todo .hint{background:none;border-color:transparent;color:#aab39a;font-size:38px;padding:8px 42px}
+</style><div id=bg></div>
+<div class=s id=s1><div class=wm id=w1></div><h1 style="margin-top:64px">Build your first<br>automation</h1><div class=sub id=sub1>A contact form that files its own messages. No code.</div></div>
+<div class=s id=s2><div class=row><div class=tile id=t1><div class=ic><svg width=150 height=150 viewBox="0 0 150 150" fill=none stroke=#b7ff00 stroke-width=6 stroke-linecap=round><rect x=25 y=12 width=100 height=126 rx=14 /><path d="M45 44h60M45 72h60"/><rect x=45 y=96 width=60 height=22 rx=8 fill=#b7ff00 /></svg></div><b id=b1>Contact form</b><em id=e1></em></div><div class=ln><u id=u1></u><s id=d1></s></div><div class=tile id=t2><div class=ic style="font:600 84px DM;letter-spacing:-.05em;color:#b7ff00">n8n</div><b id=b2>Catches it</b><em id=e2></em></div><div class=ln><u id=u2></u><s id=d2></s></div><div class=tile id=t3><div class=ic><svg width=170 height=150 viewBox="0 0 170 150" fill=none stroke=#b7ff00 stroke-width=6 stroke-linecap=round><rect x=12 y=18 width=146 height=114 rx=14 /><path d="M12 54h146M12 92h146M66 18v114"/><rect id=rowfill x=15 y=57 width=140 height=32 fill=#b7ff00 stroke=none opacity=0 /></svg></div><b id=b3>Your table</b><em id=e3></em></div></div></div>
+<div class=s id=s3><h1 style="font-size:96px">Now it’s your turn</h1><div class=todo><div id=q1><span>1</span>Add an Email field to the form</div><div id=q2><span>2</span>Save it in the table too</div><div id=q3 class=hint>Stuck? Click each step and look at what came out.</div></div></div>
+<div class=s id=s4><div class=wm id=w2 style="transform:scale(1.9)"></div></div>
+<script>
+const $=i=>document.getElementById(i),c=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),e=x=>1-Math.pow(1-c(x),3),io=x=>{x=c(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+let T,W,S;window.init=async()=>{T=await(await fetch('/tl.json')).json();W=await(await fetch('/words.json')).json();const em=await(await fetch('/web/emblem.svg')).text();for(const i of['w1','w2'])$(i).innerHTML=em+'<div><b>THE FORGE</b><i>NETWORK</i></div>';S={};for(const s of T.segs)S[s.id]=s;await document.fonts.ready;};
+const at=(id,word,n=0)=>{const s=S[id],x=W[id].filter(w=>w[0].toLowerCase().replace(/[^a-z0-9]/g,'')===word)[n];return s.out+(s.lead||0)+x[1]};
+const show=(id,a,b,t,y=36)=>{const u=e((t-a)/.6),v=io((t-b)/.35);$(id).style.opacity=u*(1-v);$(id).style.transform=`translateY(${(1-u)*y-v*20}px)`};
+const pop=(id,a,t)=>{const u=e((t-a)/.5);$(id).style.opacity=u;$(id).style.transform=`translateY(${(1-u)*40}px)`};
+const ln=(n,a,t)=>{const u=io((t-a)/.8);$('u'+n).style.transform=`scaleX(${u})`;$('d'+n).style.left=(u*150-13)+'px';$('d'+n).style.opacity=u>0&&u<1?1:0};
+window.seek=t=>{const on=(i,v)=>$(i).classList.toggle('on',v);
+ const o=t>=S.f1.out-.01; 
+ if(!o){show('s1',.1,S.a2.out-.15,t);pop('sub1',at('a1','automation'),t);show('s2',S.a2.out+.1,S.b1.out-.3,t);show('s3',999,1e4,t);show('s4',999,1e4,t);
+  const f=at('a2','fills'),m=at('a2','n8n'),l=at('a2','lands');pop('t1',S.a2.out+.4,t);pop('t2',S.a2.out+.6,t);pop('t3',S.a2.out+.8,t);ln(1,m-.55,t);ln(2,l-.5,t);
+  const th=at('a3','three');const a=[f,m+.2,l+.3];[1,2,3].forEach((i,k)=>{on('t'+i,t>=a[k]&&(t<S.a3.out||t>=th+k*.28))});$('rowfill').setAttribute('opacity',.9*e((t-l-.3)/.4));
+ }else{show('s1',999,1e4,t);show('s2',S.f1.out+.05,S.f2.out-.25,t);['t1','t2','t3'].forEach(i=>{$(i).style.opacity=1;$(i).style.transform=''});
+  const a=[at('f1','trigger'),at('f1','step'),at('f1','result')];$('b1').textContent='Trigger';$('b2').textContent='Step';$('b3').textContent='Result';$('e1').textContent='Someone sends the form';$('e2').textContent='n8n passes it on';$('e3').textContent='A new row, saved';ln(1,a[1]-.5,t);ln(2,a[2]-.5,t);[1,2,3].forEach((i,k)=>on('t'+i,t>=a[k]));$('rowfill').setAttribute('opacity',.9*e((t-a[2])/.4));
+  show('s3',S.f2.out-.05,S.f3.out-.25,t);pop('q1',at('f2','add'),t);pop('q2',at('f2','save'),t);pop('q3',at('f2','if'),t);
+  show('s4',S.f3.out,T.total-.6,t);$('w2').style.transform=`scale(${1.8+.1*e((t-S.f3.out)/2)})`;}
+};
+</script>
