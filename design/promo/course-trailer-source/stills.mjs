@@ -1,0 +1,4 @@
+import { chromium } from '/home/user/grupo-chat-tfn/tests/e2e/node_modules/playwright/index.mjs';
+const [dir, ...ts] = process.argv.slice(2); const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const p = await b.newPage({ viewport: { width: 1920, height: 1080 } }); p.on('console', (m) => { if (m.type() === 'error' || /THREE/.test(m.text())) console.log(m.text().slice(0, 700)); }); p.on('pageerror', (e) => console.log('ERR', e.stack.slice(0, 500)));
+await p.goto('http://127.0.0.1:8192/'); await p.waitForFunction(() => window.draw); await p.evaluate(() => window.READY);
+let T0 = Date.now(); for (const t of ts) { const a = Date.now(); await p.evaluate((t) => window.draw(t), +t); await p.screenshot({ path: `${dir}/${String((+t).toFixed(3)).padStart(6, '0')}.jpg`, type: 'jpeg', quality: 95 }); console.log(t, Date.now() - a, 'ms'); } await b.close();
