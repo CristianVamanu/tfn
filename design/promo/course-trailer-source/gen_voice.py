@@ -4,5 +4,5 @@ w,n,tag,ref,ex,cfg=int(sys.argv[1]),int(sys.argv[2]),sys.argv[3],sys.argv[4],flo
 m=ChatterboxTTS.from_local('m','cpu'); m.prepare_conditionals(ref,exaggeration=ex); L=json.load(open('lines.json')); J=[(k,t) for t in takes for k in (keys or L)]
 for i,(k,t) in enumerate(J):
     if i%n!=w: continue
-    a=time.time(); torch.manual_seed(100*t+7); x=m.generate(L[k][0],exaggeration=ex,cfg_weight=cfg,temperature=.75)[0].numpy(); sf.write(f'o/{tag}_{k}_{t}.wav',x,m.sr); print(tag,k,t,round(len(x)/m.sr,2),'s in',round(time.time()-a),flush=True)
+    a=time.time(); torch.manual_seed(100*t+7); x=m.generate(L[k][0],exaggeration=ex,cfg_weight=cfg,temperature=.65)[0].numpy(); sf.write(f'o/{tag}_{k}_{t}.wav',x,m.sr); print(tag,k,t,round(len(x)/m.sr,2),'s in',round(time.time()-a),flush=True)
 print('end')
