@@ -1,0 +1,3 @@
+import numpy as np,soundfile as sf; from scipy.signal import resample_poly; from faster_whisper import WhisperModel; from kokoro_onnx import Kokoro
+M='/home/user/lemomo-ai/lemo-opuscar/core/tts/'; k=Kokoro(M+'kokoro-v1.0.onnx',M+'voices-v1.0.bin'); A=[WhisperModel(m,device='cpu',compute_type='int8',cpu_threads=4) for m in ('small.en','base.en')]
+def asr(x,sr,pr=None): z=np.concatenate([np.zeros(8000,'float32'),resample_poly(x,2,3).astype('float32'),np.zeros(8000,'float32')]); return [' '.join(s.text.strip() for s in m.transcribe(z,language='en',beam_size=5,initial_prompt=pr)[0])[-30:] for m in A]
