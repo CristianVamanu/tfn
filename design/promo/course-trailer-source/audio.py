@@ -80,12 +80,16 @@ while b<39.1:
     if not (18.2<b<19.7 or 35.7<b<37.2): put(music,lp(blip(arp[i%6]+(0 if (b//4)%2 else -2 if i%6<2 else 0)),3800),b,.075,np.sin(i)*.6)
     b+=.25; i+=1
 # ---- picture hits
+MODE=sys.argv[1] if len(sys.argv)>1 else 'full'
+if MODE!='full':
+    music[:]=0; braam=lambda m,d=2.4: np.zeros(int(d*SR)); blip=lambda m: np.zeros(int(.35*SR)); clang=lambda p=1: np.zeros(int(1.8*SR))
+    def riser(d): t=T(d); return nm(hp(sweep(nz(d),300,9000,40),300)*(t/d)**2.2)
 cuts=[(4.75,'F'),(7.25,'z'),(10.75,'z'),(12.75,'z'),(15.75,'z'),(18.25,'w'),(20.25,'z'),(23.75,'w'),(25.75,'z'),(28.25,'w'),(29.25,'g'),(30.25,'g'),(31.25,'z'),(35.75,'z'),(39.25,'z'),(42.3,'F')]
 for t,k in cuts:
     if k in 'zwF': put(fx,whoosh(.42),t-.42,.34,-.4); put(fx,whoosh(.4,False),t,.22,.4)
     if k=='g': put(fx,glitch(.24),t-.10,.28)
     put(fx,impact(1.2,44),t,.42 if k!='F' else .0)
-ding=lambda m:nm(blip(m)+np.concatenate([np.zeros(int(.07*SR)),blip(m+5)])[:len(blip(m))])
+ding=(lambda m:nm(blip(m)+np.concatenate([np.zeros(int(.07*SR)),blip(m+5)])[:int(.35*SR)])) if MODE=='full' else (lambda m:np.concatenate([tick(.9),tick(1.25)]))
 for i,t in enumerate([.15,.95,1.65,2.2,2.6,2.9,3.15,3.35,3.5,3.65,3.78,3.9,4.0,4.1]): put(fx,ding(81-(i%3)*2),t+.05,.30 if i<4 else .16,[0,-.5,.5,-.7,.7][i%5]); put(fx,impact(.6,55),t+.1,.34 if i<4 else .14)   # messages landing
 put(fx,impact(2.5,34),.1,.4); put(fx,riser(3.0),1.75,.42); put(fx,braam(26,3),.15,.25); put(fx,impact(2.4,34),4.75,.9); put(fx,clang(.7),4.75,.25)
 for i in range(11): t=4.77+i*.165+.42; put(fx,whoosh(.3),t-.3,.13,-.6); put(fx,tick(1+.03*i),t,.26,.1); put(fx,blip(69+(0,3,5,7,10,12,15)[i%7]),t+.05,.16,.5)   # answered, one by one
@@ -109,17 +113,19 @@ for i,x in enumerate((.12,.78,1.44,2.10)): put(fx,impact(1.6,38+3*i),39.39+x,.85
 d=3.2; t=T(d); put(fx,nm(bp(nz(d),90,1400)*(1+.5*np.sin(ph(7+3*np.sin(5*t))))*np.minimum(1,t/.15)*np.exp(-t*.9)),42.3,.36)   # fire
 put(fx,impact(3.2,32),42.32,.7); put(fx,impact(4,30),43.5,1.0); put(fx,braam(26,4.2),43.5,.55); put(fx,clang(.55),43.5,.30)
 # ---- voice
-vo=json.load(open('vo.json'))
+VD=sys.argv[3] if len(sys.argv)>3 else 'voice'
+vo=json.load(open(sys.argv[2] if len(sys.argv)>2 else 'vo.json'))
 for k,at in vo:
-    x,sr=sf.read(f'voice/{k}.wav'); x=resample_poly(x,SR,sr) if sr!=SR else x
+    x,sr=sf.read(f'{VD}/{k}.wav'); x=resample_poly(x,SR,sr) if sr!=SR else x
     x=hp(x,75); x=x+.55*bp(x,95,230)+.28*hp(x,3200)
     e=np.sqrt(uniform_filter1d(x*x,int(.012*SR)))+1e-5; g=np.minimum(1,(.10/np.maximum(e,.10))**.62); x=nm(np.tanh(1.5*nm(x*g)),.92); put(vox,x,at,1.0)
 ir=nz(.9)*np.exp(-T(.9)*7); ir=bp(ir,250,5200); ir/=np.sqrt((ir**2).sum()); v=vox[:,0]; wet=fftconvolve(v,ir)[:N]; ir2=np.roll(ir,331); vox[:,0]+=wet*.085; vox[:,1]+=fftconvolve(v,ir2)[:N]*.085
 env=maximum_filter1d(np.abs(v),int(.10*SR)); env=uniform_filter1d(env,int(.09*SR)); duck=1-.58*np.clip(env/.35,0,1); music*=duck[:,None]; fx*=(1-.36*np.clip(env/.35,0,1))[:,None]
 rv=fftconvolve(fx.mean(1),nz(1.8)*np.exp(-T(1.8)*3))[:N]; rv=nm(bp(rv,200,6000),.10); fx+=rv[:,None]
+if MODE=='voice': fx[:]=0
 for g0,g1 in ((4.5,4.72),(7.5,7.72),(42.08,42.3),(24.4,24.6)): i0,i1=int(g0*SR),int(g1*SR); music[i0:i1]*=.3
 music[:int(4.7*SR)]*=.8
 mix=music*.62+fx*.66+vox*.92
 f=int(.5*SR); mix[-f:]*=np.linspace(1,0,f)[:,None]; mix=np.where(np.abs(mix)>.7,np.sign(mix)*(.7+.28*np.tanh((np.abs(mix)-.7)/.28)),mix)
-sf.write('mix_raw.wav',mix,SR)
+sf.write('mix_raw.wav' if MODE=='full' else f'mix_{MODE}_raw.wav',mix,SR)
 print('peak',np.abs(mix).max(),'voice rms',np.sqrt((vox**2).mean()),'music',np.sqrt((music**2).mean()),'fx',np.sqrt((fx**2).mean()))
